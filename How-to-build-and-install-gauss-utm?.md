@@ -4,7 +4,7 @@ The installation is done under **Ubuntu 16.04** with **ROS Kinetic**
 
 1. Follow the [instructions](https://github.com/grvcTeam/grvc-ual/wiki/How-to-build-and-install-grvc-ual) for install and build the [GRVC UAV abstraction layer](https://github.com/grvcTeam/grvc-ual) on release 3.0. (Instead of catkin_make, you can use catkin build to compile).
 
-2. Change ual branch to branch **fixed_wing**
+2. Change from ual master branch to branch **fixed_wing**
 ```
 $ cd ~/catkin_ws/src/ual
 $ git checkout fixed_wing
