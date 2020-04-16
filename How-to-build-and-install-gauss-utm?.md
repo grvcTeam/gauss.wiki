@@ -9,7 +9,7 @@ The installation is done under **Ubuntu 16.04** with **ROS Kinetic**
 $ cd ~/catkin_ws/src/ual
 $ git checkout fixed_wing
 ```
-3. Follow these [instructions](https://github.com/grvcTeam/grvc-ual/wiki/Setup-instructions:--PX4-SITL-(v1.7.3)-(OLD))to install **SITL PX4** if you want to do simulations.
+3. Follow these [instructions](https://github.com/grvcTeam/grvc-ual/wiki/Setup-instructions:--PX4-SITL-(v1.7.3)-(OLD)) to install **SITL PX4** if you want to do simulations.
 
 4. Follow these [instructions](https://github.com/hecperleo/upat_follower) which is a **UAV Path And Trajectory Follower**.
 
