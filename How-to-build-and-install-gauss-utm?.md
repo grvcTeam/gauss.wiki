@@ -6,7 +6,7 @@ The installation is done under **Ubuntu 16.04** with **ROS Kinetic**
 
 2. Change from ual master branch to branch **fixed_wing**
 ```
-$ cd ~/catkin_ws/src/ual
+$ cd ~/catkin_ws/src/grvc-ual
 $ git checkout fixed_wing
 ```
 3. Follow these [instructions](https://github.com/grvcTeam/grvc-ual/wiki/Setup-instructions:--PX4-SITL-(v1.7.3)-(OLD)) to install **SITL PX4** if you want to do simulations.
