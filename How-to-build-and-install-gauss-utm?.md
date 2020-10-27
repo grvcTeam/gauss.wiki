@@ -18,9 +18,14 @@ $ git checkout fixed_wing
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/grvcTeam/gauss.git
 ```
-6. Build and source your workspace.
+6. Install some extra dependencies.
+```
+$ sudo apt-get install ros-kinetic-mqtt-bridge
+```
+7. Build and source your workspace.
 ```
 $ cd ~/catkin_ws
 $ catkin build
+```
 
 
