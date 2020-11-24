@@ -68,7 +68,8 @@ find_package_handle_standard_args (GeographicLib DEFAULT_MSG
 mark_as_advanced (GeographicLib_LIBRARY_DIRS GeographicLib_LIBRARIES
   GeographicLib_INCLUDE_DIRS)
 ```
-And link it to the right place: `sudo ln -s /usr/share/cmake/geographiclib/FindGeographicLib.cmake /usr/share/cmake-3.5/Modules/`
-
-
+And link it to the right place:
+```
+sudo ln -s /usr/share/cmake/geographiclib/FindGeographicLib.cmake /usr/share/cmake-3.5/Modules/
+```
 
