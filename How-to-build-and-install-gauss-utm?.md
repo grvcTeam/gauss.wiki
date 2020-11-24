@@ -28,7 +28,7 @@ $ cd ~/catkin_ws
 $ catkin build
 ```
 
-In case GeographicLib is not found, generate a file in `/usr/share/cmake/geographiclib/FindGeographicLib.cmake` with the following content:
+In case GeographicLib is not found, create/modify the file `/usr/share/cmake/geographiclib/FindGeographicLib.cmake` with the following content (thanks, [stackoverflow](https://stackoverflow.com/questions/48169653/finding-geographiclib-in-cmake-on-debian)):
 ```
 # Look for GeographicLib
 #
