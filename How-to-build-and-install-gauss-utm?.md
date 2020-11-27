@@ -21,6 +21,7 @@ $ git clone https://github.com/grvcTeam/gauss.git
 6. Install some extra dependencies.
 ```
 $ sudo apt-get install ros-kinetic-mqtt-bridge
+$ sudo apt-get install libpugixml-dev
 ```
 7. Build and source your workspace.
 ```
