@@ -13,17 +13,23 @@ $ git checkout fixed_wing
 
 4. Follow these [instructions](https://github.com/hecperleo/upat_follower) which is a **UAV Path And Trajectory Follower**.
 
-5. Clone this repository in your workspace.
+5. Clone [Path Planner](https://github.com/Angel-M-Montes/path_planner) in your workspace
+```
+$ cd ~/catkin_ws/src
+$ git clone https://github.com/Angel-M-Montes/path_planner
+```
+
+6. Clone this repository in your workspace.
 ```
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/grvcTeam/gauss.git
 ```
-6. Install some extra dependencies.
+7. Install some extra dependencies.
 ```
 $ sudo apt-get install ros-kinetic-mqtt-bridge
 $ sudo apt-get install libpugixml-dev
 ```
-7. Build and source your workspace.
+8. Build and source your workspace.
 ```
 $ cd ~/catkin_ws
 $ catkin build
