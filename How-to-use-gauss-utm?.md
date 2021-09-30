@@ -3,7 +3,7 @@
 In order to show how the gauss-utm can be used, we are going to describe step by step how to run a simulation.
 
 
-1. First of all, be sure that you have the gauss repository updated:
+1. First of all, be sure that you have your local gauss repository updated:
 
 ```
 $ git fetch –all
