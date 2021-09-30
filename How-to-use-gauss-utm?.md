@@ -6,7 +6,6 @@ In order to show how the gauss-utm can be used, we are going to describe step by
 1. First of all, be sure that you have the gauss repository updated:
 
 ```
-$ cd ~/catkin_ws/src/gauss
 $ git fetch –all
 $ cd ~/catkin_ws/
 $ catkin build
