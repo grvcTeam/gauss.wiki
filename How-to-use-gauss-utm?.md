@@ -19,6 +19,14 @@ This JSON file is in charge of the operations definitions taking into account fl
 
 5. Run the simulation related to those configuration files. The use case is: Two UAS are flying their operation when UTM detects a violation of the safety distance between then. Therefore, the UTM propose different alternative solutions to avoid the conflict and the user have to accept the alternative flight plan. The launch simulation files are placed in gauss_tools/launch. 
 
+Before launching maybe you need to compile this line:
+
+```
+$ source ~/catkin_ws/devel/setup.bash
+
+```
+
+
 ```
 $ roslaunch gauss_tools sim_gauss_utm.launch
 
